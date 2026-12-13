@@ -2,7 +2,9 @@
   <source media="(prefers-color-scheme: dark)"
     srcset="./readme/assets/animations/dark/top.gif">
   <img src="./readme/assets/animations/light/top.gif"
-       width="100%" alt="">
+       width="100%" height="40"
+       style="height: 40px; width: 100%; object-fit: cover;"
+       alt="">
 </picture>
 
 <!-- iTerm2-inspired monochrome GitHub profile -->
@@ -51,5 +53,7 @@ Software Engineer at Kaspi.kz — fintech and international e-commerce, includin
   <source media="(prefers-color-scheme: dark)"
     srcset="./readme/assets/animations/dark/bottom.gif">
   <img src="./readme/assets/animations/light/bottom.gif"
-       width="100%" alt="">
+       width="100%" height="40"
+       style="height: 40px; width: 100%; object-fit: cover;"
+       alt="">
 </picture>
