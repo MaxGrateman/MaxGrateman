@@ -1,4 +1,4 @@
-<picture>
+<picture align="left">
   <source media="(prefers-color-scheme: dark)"
     srcset="./readme/assets/animations/dark/top.gif">
   <img src="./readme/assets/animations/light/top.gif"
