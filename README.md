@@ -1,11 +1,3 @@
-<picture align="left">
-  <source media="(prefers-color-scheme: dark)"
-    srcset="./readme/assets/animations/dark/top.gif">
-  <img src="./readme/assets/animations/light/top.gif"
-       width="100%" alt="">
-</picture>
-
-<!-- iTerm2-inspired monochrome GitHub profile -->
 <div align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./readme/assets/terminal/dark/profile.svg"><img src="./readme/assets/terminal/light/profile.svg" alt="Max Astaxov — Software Engineer at Kaspi.kz. Languages: TypeScript, JavaScript. Frontend: Vue 3, Nuxt, React, Next.js. Backend: Node.js, NestJS. Databases: PostgreSQL, MongoDB." width="100%"></picture>
 </div>
@@ -26,7 +18,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./readme/assets/terminal/dark/prompt-command.svg"><img src="./readme/assets/terminal/light/prompt-command.svg" alt="~ ❯" width="100%"></picture>
 
-<!-- Accessible, searchable profile and project information -->
 <details>
 <summary>Text version</summary>
 
@@ -46,10 +37,3 @@ Software Engineer at Kaspi.kz — fintech and international e-commerce, includin
 - [Bulk Buyz](https://github.com/MaxGrateman/bulk-buyz) — E-commerce application for digital products. (React · Node.js · MongoDB)
 
 </details>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="./readme/assets/animations/dark/bottom.gif">
-  <img src="./readme/assets/animations/light/bottom.gif"
-       width="100%" alt="">
-</picture>
